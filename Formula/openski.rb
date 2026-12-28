@@ -1,8 +1,8 @@
 class Openski < Formula
-  desc "Ski simulator built on open terrain data, with three real mountains"
+  desc "Ski simulator built on open terrain data, with five real mountains"
   homepage "https://github.com/deep-blue-dark-red/openski"
-  url "https://github.com/deep-blue-dark-red/openski/releases/download/v0.1.0/openski-macos-arm64-0.1.0.tar.xz"
-  sha256 "80abd43baaddce681a761eb8083bc048c02fe5cda41c407cb7f96c130fc8f61e"
+  url "https://github.com/deep-blue-dark-red/openski/releases/download/v0.2.0/openski-macos-arm64-0.2.0.tar.xz"
+  sha256 "858b982248afb33cd4c1296d6e50df8f9df6fbefd20a4dc02f380eef9c368707"
 
   depends_on arch: :arm64
   depends_on macos: :sequoia
